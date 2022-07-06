@@ -5,6 +5,8 @@ Describe the system, its purpose and how to access and use it.
 
 ## Purchase Requisition (PR) Entry
 - Do sample entry of PR.
+- Invite persons to logout/log in and do PR update, approval etc.
+- PR update privileges.
 
 ## Configuration
 - Configure accounts of persons who will participate in the PT.
