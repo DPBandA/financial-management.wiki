@@ -1,12 +1,13 @@
 # Pilot Testing (PT)
 
 ## Description
-Describe the system, its purpose and how to access and use it.
+- Describe the system, its purpose and how to access and use it.
+- Demonstrate user preferences such as changing theme.
 
 ## Purchase Requisition (PR) Entry
 - Do sample entry of PR.
 - Invite persons to logout/log in and do PR update, approval etc.
-- PR update privileges.
+- Discuss PR update privileges: who can update a PR for example.
 
 ## Configuration
 - Configure accounts of persons who will participate in the PT.
