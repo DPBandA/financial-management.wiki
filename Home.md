@@ -1,2 +1,2 @@
 # Introduction
-Welcome to the Financial Management wiki!
+Welcome to the Financial Management (FM) wiki!
